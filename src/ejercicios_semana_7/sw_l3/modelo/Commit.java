@@ -1,4 +1,4 @@
-package ejercicios_semana_7.sw_l3;
+package ejercicios_semana_7.sw_l3.modelo;
 
 public class Commit {
     private String codigo;

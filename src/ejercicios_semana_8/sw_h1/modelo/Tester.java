@@ -1,4 +1,4 @@
-package ejercicios_semana_8.sw_h1;
+package ejercicios_semana_8.sw_h1.modelo;
 
 public class Tester extends Empleado {
     public Tester(String id, String nombre, double salario) { super(id, nombre, salario); }

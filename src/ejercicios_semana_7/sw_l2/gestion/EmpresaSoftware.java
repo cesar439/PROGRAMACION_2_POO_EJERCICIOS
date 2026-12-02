@@ -1,4 +1,6 @@
-package ejercicios_semana_7.sw_l2;
+package ejercicios_semana_7.sw_l2.gestion;
+
+import ejercicios_semana_7.sw_l2.modelo.Proyecto;
 
 import java.util.ArrayList;
 

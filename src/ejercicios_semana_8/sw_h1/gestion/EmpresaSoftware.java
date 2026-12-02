@@ -1,5 +1,5 @@
-package ejercicios_semana_8.sw_h1;
-
+package ejercicios_semana_8.sw_h1.gestion;
+import ejercicios_semana_8.sw_h1.modelo.*;
 import java.util.ArrayList;
 
 public class EmpresaSoftware {

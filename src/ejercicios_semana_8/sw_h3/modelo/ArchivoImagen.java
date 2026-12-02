@@ -1,4 +1,4 @@
-package ejercicios_semana_8.sw_h3;
+package ejercicios_semana_8.sw_h3.modelo;
 
 public class ArchivoImagen extends Archivo {
     public ArchivoImagen(String nombre, double tamanoMB) { super(nombre, tamanoMB); }

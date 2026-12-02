@@ -1,5 +1,6 @@
-package ejercicios_semana_7.sw_l2;
-
+package ejercicios_semana_7.sw_l2.interfaz;
+import ejercicios_semana_7.sw_l2.gestion.*;
+import ejercicios_semana_7.sw_l2.modelo.*;
 public class MainEmpresa {
     public static void main(String[] args) {
         Proyecto p1 = new Proyecto("P01", "ERP", 15000);

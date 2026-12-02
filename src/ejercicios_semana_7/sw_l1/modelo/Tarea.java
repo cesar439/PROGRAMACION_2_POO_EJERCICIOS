@@ -1,4 +1,4 @@
-package ejercicios_semana_7.sw_l1;
+package ejercicios_semana_7.sw_l1.modelo;
 
 public class Tarea {
     private String codigo;

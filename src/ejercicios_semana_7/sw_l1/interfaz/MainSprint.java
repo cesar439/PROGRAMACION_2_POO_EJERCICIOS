@@ -1,5 +1,5 @@
-package ejercicios_semana_7.sw_l1;
-
+package ejercicios_semana_7.sw_l1.interfaz;
+import ejercicios_semana_7.sw_l1.gestion.*;
 public class MainSprint {
     public static void main(String[] args) {
         Sprint sprint = new Sprint();

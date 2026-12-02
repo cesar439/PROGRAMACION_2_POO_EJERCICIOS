@@ -1,5 +1,5 @@
-package ejercicios_semana_7.sw_l3;
-
+package ejercicios_semana_7.sw_l3.interfaz;
+import ejercicios_semana_7.sw_l3.gestion.Repositorio;
 public class MainRepositorio {
     public static void main(String[] args) {
         Repositorio repo = new Repositorio();

@@ -1,5 +1,5 @@
-package ejercicios_semana_8.sw_h2;
-
+package ejercicios_semana_8.sw_h2.gestion;
+import ejercicios_semana_8.sw_h2.modelo.*;
 import java.util.ArrayList;
 
 public class GestorNotificaciones {

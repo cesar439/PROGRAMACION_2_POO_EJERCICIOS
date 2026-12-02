@@ -1,4 +1,4 @@
-package ejercicios_semana_7.sw_l2;
+package ejercicios_semana_7.sw_l2.modelo;
 
 public class Proyecto {
     private String codigo;

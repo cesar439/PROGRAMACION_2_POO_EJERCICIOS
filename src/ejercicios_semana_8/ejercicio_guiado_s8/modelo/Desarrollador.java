@@ -1,4 +1,4 @@
-package ejercicios_semana_8.ejercicio_guiado_s8;
+package ejercicios_semana_8.ejercicio_guiado_s8.modelo;
 
 public class Desarrollador extends Usuario {
     private String lenguaje;

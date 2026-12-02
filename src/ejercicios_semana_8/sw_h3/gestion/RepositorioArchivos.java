@@ -1,4 +1,6 @@
-package ejercicios_semana_8.sw_h3;
+package ejercicios_semana_8.sw_h3.gestion;
+import ejercicios_semana_8.sw_h3.modelo.*;
+import ejercicios_semana_8.sw_h3.modelo.Archivo;
 
 import java.util.ArrayList;
 

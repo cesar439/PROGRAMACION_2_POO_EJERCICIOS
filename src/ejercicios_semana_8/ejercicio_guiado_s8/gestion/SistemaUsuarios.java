@@ -1,5 +1,5 @@
-package ejercicios_semana_8.ejercicio_guiado_s8;
-
+package ejercicios_semana_8.ejercicio_guiado_s8.gestion;
+import ejercicios_semana_8.ejercicio_guiado_s8.modelo.*;
 import java.util.ArrayList;
 
 public class SistemaUsuarios {

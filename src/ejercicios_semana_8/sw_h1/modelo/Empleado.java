@@ -1,4 +1,4 @@
-package ejercicios_semana_8.sw_h1;
+package ejercicios_semana_8.sw_h1.modelo;
 
 public class Empleado {
     private String identificacion;

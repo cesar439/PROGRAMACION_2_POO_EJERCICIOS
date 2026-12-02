@@ -1,5 +1,6 @@
-package ejercicios_semana_8.ejercicio_guiado_s8;
-
+package ejercicios_semana_8.ejercicio_guiado_s8.interfaz;
+import ejercicios_semana_8.ejercicio_guiado_s8.gestion.*;
+import ejercicios_semana_8.ejercicio_guiado_s8.modelo.*;
 public class MainUsuarios {
     public static void main(String[] args) {
         SistemaUsuarios sistema = new SistemaUsuarios();
